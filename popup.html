@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal Sound Mode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="icons/icon48.png" alt="" class="logo" width="48" height="48">
+      <h1>🐾 Animal Sound Mode</h1>
+      <p class="subtitle">Choose your browsing soundtrack</p>
+    </header>
+
+    <div class="mode-selector">
+      <button class="mode-btn" data-mode="cat" title="Only cat meows">
+        <span class="emoji">🐱</span>
+        <span class="label">Cat Mode</span>
+      </button>
+      <button class="mode-btn" data-mode="dog" title="Only dog barks">
+        <span class="emoji">🐕</span>
+        <span class="label">Dog Mode</span>
+      </button>
+      <button class="mode-btn" data-mode="farm" title="Cow, goat, chicken">
+        <span class="emoji">🌾</span>
+        <span class="label">Farm Mode</span>
+      </button>
+      <button class="mode-btn" data-mode="jungle" title="Lion, monkey">
+        <span class="emoji">🌴</span>
+        <span class="label">Jungle Mode</span>
+      </button>
+      <button class="mode-btn" data-mode="random" title="Random from all animals">
+        <span class="emoji">🎲</span>
+        <span class="label">Random Mode</span>
+      </button>
+    </div>
+
+    <footer>
+      <p class="hint">Sounds play on click, scroll, type & page load</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
