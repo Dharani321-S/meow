@@ -4,8 +4,8 @@ A fun Chrome extension that turns normal browsing into an animal sound experienc
 
 ## Features
 
-- **5 Sound Modes**: Cat, Dog, Farm, Jungle, or Random
-- **7 Animal Sounds**: Cat meow, dog bark, cow moo, goat scream, lion roar, chicken cluck, monkey
+- **Sound Modes**: Cat, Dog, Farm, Cow, Lion, Monkey, Hyena, Dino, Melody, Crunch, Snake, Birds, Thunder, Peacock, Dolphin, Airplane, CSK, RCB, Crazy, Love, Macha, Friend Laugh, Mystery, Venam, or Random
+- **Animal + Fun Sounds**: Cat, dog, cow, goat, chicken, lion, monkey, hyena, dinosaur + fart/zip/faahh + melody + CSK/RCB crowd + voice + friend laugh + crunch/snake/birds/thunder/peacock/dolphin/airplane + mystery animals
 - **Smart Cooldown**: Prevents sound overlap with 800ms delay between plays
 - **Debounced Events**: Scroll and keypress are debounced to avoid sound spam
 
@@ -58,8 +58,28 @@ Click the extension icon to choose your mode, then browse any website. Sounds pl
 - **Cat Mode** 🐱 – Only cat meows
 - **Dog Mode** 🐕 – Only dog barks
 - **Farm Mode** 🌾 – Cow, goat, chicken
-- **Jungle Mode** 🌴 – Lion, monkey
-- **Random Mode** 🎲 – Any animal (default)
+- **Cow Mode** 🐄 – Only cow moo
+- **Lion Mode** 🦁 – Only lion roar
+- **Monkey Mode** 🐒 – Only monkey sound
+- **Hyena Mode** 🐺 – Only hyena laugh
+- **Dino Mode** 🦖 – Only dinosaur roar
+- **Melody Mode** 🎶 – Melody track
+- **Crunch** 🍪 – Crunch sound only
+- **Snake** 🐍 – Snake hiss only
+- **Birds** 🌅 – Morning birds chirping
+- **Thunder** ⛈ – Thunder only
+- **Peacock** 🦚 – Peacock sound only
+- **Dolphin** 🐬 – Dolphin sound only
+- **Airplane** ✈️ – Airplane flyby only
+- **CSK Mode** 💛 – CSK style crowd / stadium theme
+- **RCB Mode** 🔴 – RCB style crowd / stadium theme
+- **Crazy Mode** 🤪 – Keyboard → random animals, scroll → roar, double-click → goat scream
+- **Love Mode** ❤️ – “I love you” toy-style voice
+- **Macha Mode** 🧑‍🤝‍🧑 – Tamil “macha” meme voice
+- **Friend Laugh** 😄 – Light, heaven-like friend laugh
+- **Mystery Mode** ❓ – Random rare animals (elephant, wolf, parrot)
+- **Venam** 🚫 – Mute (no sound)
+- **Random Mode** 🎲 – Any sound (default)
 
 ## License
 
